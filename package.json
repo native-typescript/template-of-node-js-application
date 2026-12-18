@@ -12,7 +12,7 @@
 		"@native-typescript/stringifying-arktype-errors": "10.0.0",
 		"arktype": "3.0.10"
 	},
-	"description": "",
+	"description": "A template of a Node.js application.",
 	"devDependencies": {
 		"@commitlint/cli": "21.3.0",
 		"@commitlint/types": "21.3.0",
