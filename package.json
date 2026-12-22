@@ -9,7 +9,7 @@
 	},
 	"dependencies": {
 		"@native-typescript/loader-of-typescript-for-node-js": "10.0.0",
-		"@native-typescript/stringifying-arktype-errors": "10.0.0",
+		"@native-typescript/stringifying-arktype-errors": "10.0.1",
 		"arktype": "3.0.10"
 	},
 	"description": "A template of a Node.js application.",
